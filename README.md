@@ -1,8 +1,3 @@
-Sahi pakde hain! Hum Anthropic dwara open-source kiye gaye **Model Context Protocol (MCP)** ki baat kar rahe hain, jo LLMs (Large Language Models) ke saath external data aur tools ko connect karne ka ek naya **universal standard** hai.
-
-Pehle jab kisi AI model ko Github, Postgres Database, Slack ya Local Filesystem se connect karna hota tha, toh har ek tool ke liye alag se custom code/integration likhna padta tha. MCP ise **"USB-C port for AI"** bana deta hai—ek baar standard format me connect kar diya, toh koi bhi AI application use seamlessly access kar sakti hai.
-
----
 
 ## 🏗️ Core Architecture & Terminology
 
