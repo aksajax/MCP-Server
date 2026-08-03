@@ -1,5 +1,6 @@
 
 ## 🏗️ Core Architecture & Terminology
+<img width="683" height="449" alt="image" src="https://github.com/user-attachments/assets/cf7ffa2c-3fd1-4d29-9cc5-19f509fe06c0" />
 
 MCP system me **3 main components** hote hain:
 
